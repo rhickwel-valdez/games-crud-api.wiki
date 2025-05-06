@@ -19,7 +19,7 @@ Impact","genre":"Action RPG","releaseYear":2020,"platform":"PC, Mobile, PlayStat
     * Body: `{ "_id": "68185ecf0a53c9c298b71238", "title": "Minecraft Updated", "genre": "Sandbox", "releaseYear": 2011, "platform": "Multi-platform" }`
     * Output: `{"message":"Game updated"}`
 4. Delete a Game
-    * Endpoint: `DELETE http://localhost/games-crud-app/read.php`
+    * Endpoint: `DELETE http://localhost/games-crud-app/delete.php`
     * Body: `{ "_id": "68185ecf0a53c9c298b71238" }`
     * Output: `{"message":"Game deleted"}`
 
